@@ -3,7 +3,6 @@
 - 공공 웹 플랫폼 기획, 개발, 운영 2년 3개월 (요구사항 정의부터 화면 설계, 데이터 이관, 운영 인수인계까지)
 - 시장 리서치와 AI 프로토타이핑으로 서비스를 직접 구현하고 테스트로 검증
 
-포트폴리오 [gukheesong-portfolio.vercel.app](https://gukheesong-portfolio.vercel.app) &nbsp;|&nbsp; 블로그 [ookie.tistory.com](https://ookie.tistory.com)
 
 ---
 
