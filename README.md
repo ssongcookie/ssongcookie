@@ -1,96 +1,31 @@
-<div align="center">
+### 사용자 문제를 정책과 화면으로 풀고, 프로토타입으로 직접 검증하는 PM
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=ssongcookie&fontColor=ffffff&fontSize=55&fontAlignY=40&desc=Backend%20Developer&descSize=18&descAlignY=62)
+- 공공 웹 플랫폼 기획, 개발, 운영 2년 3개월 (요구사항 정의부터 화면 설계, 데이터 이관, 운영 인수인계까지)
+- 시장 리서치와 AI 프로토타이핑으로 서비스를 직접 구현하고 테스트로 검증
 
-</div>
+포트폴리오 [gukheesong-portfolio.vercel.app](https://gukheesong-portfolio.vercel.app) &nbsp;|&nbsp; 블로그 [ookie.tistory.com](https://ookie.tistory.com)
 
-## About Me
+---
 
-기능 구현에 그치지 않고 지속 가능한 구조를 고민하며, 사용자 곁에서 오래가는 서비스를 만드는 데 기여하고자 합니다.
+#### 대표 프로젝트
 
-Java · Spring Boot 기반 백엔드 개발 <br/>
-도메인 모델 중심 설계와 동시성·성능 문제 해결에 관심이 많습니다 <br/>
-배운 내용은 [기술 블로그](https://velog.io/@ssongcookie/posts)에 기록합니다
+| 프로젝트 | 한 일 | 결과 |
+|---|---|---|
+| [코코이코](https://github.com/ssongcookie/kokoiko-landing) | 일본인 대상 당일 버스투어 랜딩, 결제 화면 기획과 구현 (1인) | 결제 이탈 요인 4가지 정의, 7일 만에 배포, 지원 36명 중 최종 선정되어 실서비스 채택 |
+| [파릇](https://github.com/ssongcookie/parut) | 농산물 타임딜 커머스 (6인 팀 리드, 기획, 백엔드) | 주문상품 단위 환불, 정산 정책 설계, 정산 1만 건 처리 1.95초 → 0.28초 (85.5% 단축) |
+| [보내드림](https://github.com/ssongcookie/bonae-dream-logistics) | B2B 물류 허브 경로 탐색과 캐싱 (6인 팀 백엔드) | 같은 경로 재조회는 계산 없이 캐시로 응답, Redis 장애에도 경로 조회 유지 |
+| [8282](https://github.com/ssongcookie/sparta-challenge-8282) | 배달 앱 메뉴, 카테고리, 지역 도메인 (6인 팀 백엔드) | 같은 이름 동시 생성과 다른 가게 메뉴 수정을 DB 제약과 소유권 확인으로 차단 |
 
-## Tech Stack
+#### 직접 만든 서비스
 
-**Language** <br/>
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+| 서비스 | 내용 |
+|---|---|
+| [SwitchSwitch v2](https://github.com/ssongcookie/switchswitch-v2) | 사진 한 장으로 AI가 카드 초안을 채우는 카드형 물물교환, 서로 원하는 상대 양방향 매칭 |
+| [미루기 박물관](https://github.com/ssongcookie/miru-museum) | 미룬 일과 저장만 한 링크를 묵은 기간만큼 깊은 지층의 유물로 전시하는 웹앱 |
+| [오늘의 작은 성공](https://github.com/ssongcookie/small-win) | 작은 미션을 뽑고 해내며 고양이와 화분을 키우는 모바일 웹앱 |
 
-**Backend** <br/>
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![JPA](https://img.shields.io/badge/Spring_Data_JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![QueryDSL](https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square&logoColor=white)
-![Servlet](https://img.shields.io/badge/Servlet%2FJSP-007396?style=flat-square&logo=openjdk&logoColor=white)
+#### 도구
 
-**Database** <br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**Testing** <br/>
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square&logoColor=white)
-![AssertJ](https://img.shields.io/badge/AssertJ-5A29E4?style=flat-square&logoColor=white)
-
-**DevOps & Infrastructure** <br/>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Tools & Collaboration** <br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-
-**Currently Learning** <br/>
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
-
-
-## Projects
-
-### Professional Experience
-
-**대가야 건강누리마을 디지털 타운** <br/>
-공공기관 통합 플랫폼의 관제 대시보드를 개발하고 Linux 기반 서버 환경을 구축했습니다.  
-Kakao Map Custom Overlay 기반 공간 데이터 시각화, 좌표 데이터 가공, 민감정보 암·복호화를 담당했습니다. <br/>
-`JavaScript` `Kakao Map API` `Oracle` `Linux`
-
-> 서비스 안정성 확보에 기여하여 발주처의  
-> 2023년 경상북도 혁신 및 적극행정 우수사례 경진대회 최우수상 수상에 기여했습니다.
-
-**SOC 기술마켓 플랫폼 구축·고도화** <br/>
-공공 기술거래 플랫폼의 통합시범 구축과 1·2차 고도화 및 유지보수에 참여했습니다. <br/>
-`Java` `Spring` `MySQL`
-
-
-### Personal & Team Projects
-
-**8282 주문 관리 플랫폼** · [GitHub](https://github.com/blue-park-programmer/sparta-challenge-8282) <br/>
-Spring Boot 기반의 배달 주문·결제·리뷰 관리 플랫폼입니다.  
-Menu·Option·Category·Region 도메인을 담당하고, 검색·페이징과 소유권 검증, soft delete 정책을 구현했습니다.  
-Partial Unique Index를 적용해 삭제된 이름의 재사용을 허용하면서 동시 생성 중복을 방지했습니다. <br/>
-`Java 17` `Spring Boot 3.5` `Spring Security` `JPA` `QueryDSL` `PostgreSQL` `Docker` `AWS`
-
-**shopping-app** · [GitHub](https://github.com/ssongcookie) <br/>
-상품·주문·재고 흐름을 도메인 모델 중심으로 구현한 Spring Boot 개인 프로젝트입니다. <br/>
-`Java 17` `Spring Boot` `Spring Data JPA` `PostgreSQL` `Docker Compose`
-
-**SwitchSwitch** · [GitHub](https://github.com/ssongcookie) <br/>
-카드 형식으로 물건을 등록하고 교환하는 물물교환 플랫폼입니다.  
-5인 팀 프로젝트로 서비스 기획과 웹 기능 개발에 참여했습니다. <br/>
-`Java` `Spring` `MySQL` `JavaScript`
-
-**TogetherHiking** · [GitHub](https://github.com/ssongcookie) <br/>
-산행 모임과 동행 신청을 관리하는 5인 팀 프로젝트입니다.  
-일정 CRUD, 동행 신청의 중복·정원 초과 검증, 공통 Filter Chain 기반 인증·권한, 관리자 승인 화면을 구현했습니다. <br/>
-`Java` `Servlet/JSP` `JDBC` `Oracle` `jQuery` `AJAX`
+- AI 프로토타이핑: Claude Code, Codex CLI, Antigravity, Gemini API, MCP
+- 기획, 협업: Notion, Figma, Trello, Slack, GA4
+- 개발: Java, Spring Boot, SQL, AWS, Vercel, Swagger, Postman, JMeter, GitHub
